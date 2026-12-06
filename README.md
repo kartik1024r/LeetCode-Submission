@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0217-contains-duplicate](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0283-move-zeroes) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/kartik1024r/LeetCode-Submission/tree/master/1512-number-of-good-pairs) |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0015-3sum) |
+| [0217-contains-duplicate](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
