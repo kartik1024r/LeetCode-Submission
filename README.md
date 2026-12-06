@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0238-product-of-array-except-self](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0268-missing-number) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0015-3sum) |
 | [0268-missing-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kartik1024r/LeetCode-Submission/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/kartik1024r/LeetCode-Submission/tree/master/0283-move-zeroes) |
 ## String
